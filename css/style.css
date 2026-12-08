@@ -271,7 +271,7 @@ p  { color: var(--text-muted); line-height: 1.75; }
   text-decoration: none;
 }
 .nav-logo-img {
-  height: 36px;
+  height: 48px;
   width: auto;
 }
 .nav-logo-img.nav-logo-dark { display: none; }
@@ -958,6 +958,7 @@ h1.hero-title .titleText {
 /* Mobile */
 @media (max-width: 640px) {
   :root { --nav-h: 60px; }
+  .nav-logo-img { height: 40px; }
   .container { padding: 0 16px; }
   h1 { font-size: 30px; }
   h2 { font-size: 24px; }
